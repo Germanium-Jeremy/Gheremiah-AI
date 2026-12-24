@@ -2,7 +2,7 @@ import torch
 import torch.nn as nn
 from scripts.transformers_06.block import Block
 
-class TinyLM(nn.Module):
+class GheremiahAI(nn.Module):
     def __init__(self, vocab_size, block_size, n_embd=64, n_head=4, n_layer=3):
         super().__init__()
         self.tok = nn.Embedding(vocab_size, n_embd)  # which character
