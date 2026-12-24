@@ -86,7 +86,7 @@ The tokenizer and reply loop must be provided separately.
 
 ## Progress
 - [x] Setup
-- [ ] Tokenizer
+- [x] Tokenizer
 - [ ] Data split and batches
 - [ ] Bigram model and training
 - [ ] Transformer
