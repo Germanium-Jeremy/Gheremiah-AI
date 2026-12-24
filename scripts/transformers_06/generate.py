@@ -3,7 +3,7 @@ from pathlib import Path
 import torch
 from torch.nn import functional as F
 from scripts.data_splitting_02.data_batches import block_size
-from scripts.transformer_06.model import TinyLM
+from scripts.transformers_06.model import TinyLM
 
 chars = json.loads(Path("data/vocab.json").read_text(encoding="utf-8"))
 model = TinyLM(len(chars), block_size)

@@ -89,7 +89,7 @@ The tokenizer and reply loop must be provided separately.
 - [x] Tokenizer
 - [x] Data split and batches
 - [x] Bigram model and training
-- [ ] Transformer
+- [x] Transformer
 - [ ] Pretraining
 - [ ] Chat training
 - [ ] Testing
