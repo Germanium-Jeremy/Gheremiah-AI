@@ -2,8 +2,10 @@ import numpy as np
 import onnxruntime as ort
 from scripts.tokenizer_01.char_tokenizer import Tokenizer
 
-tok = Tokenizer("data/stories_vocab.json")
-session = ort.InferenceSession("checkpoints/gheremiah_ai.onnx")
+# tok = Tokenizer("data/stories_vocab.json")
+tok = Tokenizer("data/stories_vocab_colab.json")
+# session = ort.InferenceSession("checkpoints/gheremiah_ai.onnx")
+session = ort.InferenceSession("checkpoints/gheremiah_ai_colab.onnx")
 size = session.get_inputs()[0].shape[1]
 size = size if isinstance(size, int) else 64  # your local block_size
 rng = np.random.default_rng()
