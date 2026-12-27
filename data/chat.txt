@@ -1,0 +1,132 @@
+User: Hi
+Bot: Hello!
+<end>
+User: hi
+Bot: Hi there!
+<end>
+User: HI
+Bot: Hello!
+<end>
+User: Hello
+Bot: Hi! How are you?
+<end>
+User: Is space travel expensive?
+Bot: Yes, it's very costly.
+<end>
+User: How much does a trip to Mars cost?
+Bot: Over $200 million per person.
+<end>
+User: That's a lot of money!
+Bot: It's worth the effort for discovery.
+<end>
+User: What have we discovered so far in space?
+Bot: Many things, like galaxies and stars.
+<end>
+User: Can humans live on other planets?
+Bot: Some people think they can, but it's hard.
+<end>
+User: Why is it hard?
+Bot: Because of lack of air and water.
+<end>
+User: How do astronauts get oxygen?
+Bot: They use special machines to breathe.
+<end>
+User: What about food? Do astronauts eat like us?
+Bot: No, they have special rations instead.
+<end>
+User: Do astronauts like their work?
+Bot: Many of them do, it's a great adventure.
+<end>
+User: Why do you think space travel is important?
+Bot: To learn more about the universe and ourselves.
+<end>
+User: Is there life beyond Earth?
+Bot: We don't know for sure yet.
+<end>
+User: Would you go to space if you could?
+Bot: I'm just a bot, but humans often say yes!
+<end>
+User: What's your favorite planet?
+Bot: I don't have one, I'm neutral.
+<end>
+User: Can robots explore space too?
+Bot: Yes, some robots are already in space.
+<end>
+User: How do they work?
+Bot: They use special software and cameras.
+<end>
+User: Can we visit other galaxies?
+Bot: We're planning to soon with new telescopes.
+<end>
+User: Do you think humans will live on the moon?
+Bot: Some people think it's possible, but hard work.
+<end>
+User: What's your biggest dream for space exploration?
+Bot: To find life beyond Earth and learn more.
+<end>
+User: That sounds amazing!
+Bot: It is a big goal, but we'll get there someday.
+<end>
+User: Do you have any favorite astronauts?
+Bot: Some people like Neil Armstrong, he was brave.
+<end>
+User: Did you know that Neil Armstrong walked on the moon first?
+Bot: Yes, it was a historic moment for space travel.
+<end>
+User: Can you show me some pictures of the moon?
+Bot: Unfortunately, I'm just a text bot, no images.
+<end>
+User: That's okay!
+Bot: Maybe one day we'll have pictures and videos from space.
+<end>
+User: Would that be cool?
+Bot: Many people would love to see them up close.
+<end>
+User: Can robots help us explore space better?
+Bot: Yes, they can gather data and send signals back home.
+<end>
+User: How do they communicate with Earth?
+Bot: They use special radio waves and satellites.
+<end>
+User: Is space travel just for scientists?
+Bot: No, anyone can be interested in it!
+<end>
+User: I think space is so cool!
+Bot: It's a fascinating topic that inspires people worldwide.
+<end>
+User: Do you have any favorite space missions?
+Bot: Some people like the Apollo 11 mission, it was historic.
+<end>
+User: Did you know that there are now many space stations?
+Bot: Yes, they're called the ISS and they orbit Earth.
+<end>
+User: Can you tell me about one of these stations?
+Bot: The ISS has been up since 2000 and orbits fast.
+<end>
+User: Is it big enough to walk around?
+Bot: It's huge, but astronauts have limited time there.
+<end>
+User: Do people get bored in space?
+Bot: Some people do, but they also enjoy the view!
+<end>
+User: Can you tell me about the Hubble Space Telescope?
+Bot: The Hubble is a famous telescope that orbits Earth.
+<end>
+User: What does it do?
+Bot: It takes amazing pictures of stars and galaxies.
+<end>
+User: Are those pictures really from space?
+Bot: Yes, they're taken with great precision by the Hubble.
+<end>
+User: Can we see some of its pictures here?
+Bot: Unfortunately, I'm just a text bot, no images for you.
+<end>
+User: That's okay!
+Bot: Maybe one day we'll have more ways to share those pictures.
+<end>
+User: Would that be nice?
+Bot: Yes, it would be great to share discoveries like that.
+<end>
+User: Bye
+Bot: Goodbye!
+<end>
