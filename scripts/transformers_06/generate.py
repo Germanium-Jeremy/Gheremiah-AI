@@ -3,10 +3,10 @@ from pathlib import Path
 import torch
 from torch.nn import functional as F
 from scripts.data_splitting_02.data_batches import block_size
-from scripts.transformers_06.model import TinyLM
+from scripts.transformers_06.model import GheremiahAI
 
 chars = json.loads(Path("data/vocab.json").read_text(encoding="utf-8"))
-model = TinyLM(len(chars), block_size)
+model = GheremiahAI(len(chars), block_size)
 model.load_state_dict(torch.load("checkpoints/gheremiah_lm.pt"))
 model.eval()
 

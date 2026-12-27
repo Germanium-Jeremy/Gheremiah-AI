@@ -3,7 +3,7 @@ from pathlib import Path
 import torch
 from torch.nn import functional as F
 from scripts.tokenizer_01.char_tokenizer import Tokenizer
-from scripts.transformers_06.model import TinyLM
+from scripts.transformers_06.model import GheremiahAI
 
 torch.manual_seed(42)
 device = "cuda" if torch.cuda.is_available() else "cpu"
@@ -31,7 +31,7 @@ def loss_on(name):
     y = torch.stack([d[i+1:i+size+1] for i in starts]).to(device)
     return F.cross_entropy(model(x).view(-1, tok.vocab_size), y.view(-1))
 
-model = TinyLM(tok.vocab_size, **cfg).to(device)
+model = GheremiahAI(tok.vocab_size, **cfg).to(device)
 optimizer = torch.optim.AdamW(model.parameters(), lr=0.001)
 Path("checkpoints").mkdir(exist_ok=True)
 
