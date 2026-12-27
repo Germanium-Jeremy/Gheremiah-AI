@@ -93,4 +93,4 @@ The tokenizer and reply loop must be provided separately.
 - [x] Pretraining
 - [x] Chat training
 - [x] Testing
-- [ ] ONNX export
+- [x] ONNX export
