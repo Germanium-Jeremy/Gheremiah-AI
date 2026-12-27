@@ -4,4 +4,6 @@
 __pycache__
 checkpoints
 data/TinyStoriesV2-GPT4-valid.txt
+data/memory.json
+data/chat_own.txt
 model.zip

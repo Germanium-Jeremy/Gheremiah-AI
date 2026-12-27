@@ -62,10 +62,26 @@ Bot: Hello! How are you?
 <end>
 ```
 
-The model learns to reply after `Bot:` and to stop at `<end>`.
+The model learns to reply after `Bot:` and to stop at `<end>`. Multi-turn
+conversations keep all turns in order, blank lines separate conversations, and
+training loss is masked to assistant replies plus `<end>`. A held-out validation
+set is reported separately (`data/chat_val.txt` when present, otherwise a
+conversation-level split of `data/chat.txt`), and the best checkpoint is saved
+with its tokenizer, source, and validation results.
+
+Convert message datasets with `python -m scripts.chat_08.convert input.jsonl data/chat_new.txt`.
 
 ### 9. Testing
-Ask the same set of questions after each run and compare replies.
+Ask the same set of questions after each run and compare replies:
+
+```bash
+python -m scripts.chat_08.evaluate_tests
+python -m unittest discover -s tests
+```
+
+The chat runtime sends recent complete turns and stops at `<end>`. Selected
+memories persist in `data/memory.json` and can be managed inside the chat:
+`/remember <text>`, `/memories`, `/edit <id> <text>`, `/forget <id>`, `/clear`, `/quit`.
 
 ### 10. Export
 Use `torch.onnx.export`, then check the result with ONNX Runtime.

@@ -1,0 +1,9 @@
+[
+  {"name": "greeting", "turns": ["Hi"]},
+  {"name": "short-answer", "turns": ["How are you today?"]},
+  {"name": "topic-change", "turns": ["Is space travel expensive?", "What is your favorite planet?"]},
+  {"name": "follow-up", "turns": ["I am learning to play the piano.", "What instrument am I learning?"]},
+  {"name": "clarification", "turns": ["Tell me about space.", "Can you be more specific?"]},
+  {"name": "memory", "memories": ["My dog's name is Miso."], "turns": ["What is my dog's name?"]},
+  {"name": "uncertainty", "turns": ["Who won the 1998 World Cup?"]}
+]
